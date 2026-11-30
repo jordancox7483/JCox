@@ -1,5 +1,5 @@
 <!-- Mini Trip Map widget -->
-<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 
 <div id="miniTripMapCard" style="position:relative; margin:0 0 12px 0;">
   <div id="miniTripMap" style="height:200px; border-radius:8px; overflow:hidden; background:#f2f2f2;">
@@ -71,7 +71,7 @@
     return new Promise(resolve => {
       if (window.L && L.map) return resolve();
       const s = document.createElement('script');
-      s.src = 'https://unpkg.com/leaflet/dist/leaflet.js';
+      s.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
       s.onload = resolve;
       document.head.appendChild(s);
     });
